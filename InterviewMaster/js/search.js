@@ -1,0 +1,5 @@
+import { debounce, escapeHtml } from './utils.js';
+/** Initialize global search. */
+export function initSearch(state) { const input = document.getElementById('globalSearch'); input.addEventListener('input', debounce(() => renderResults(state, input.value.trim()), 180)); }
+/** Render search results. */
+function renderResults(state, query) { if (!query) return; const haystack = [...state.questions.map((item)=>({type:'Question',title:item.question,body:item.answer})), ...state.topics.map((item)=>({type:'Topic',title:item.title,body:item.priority})), ...Object.keys(state.cheatsheets).map((title)=>({type:'Cheat Sheet',title,body:state.cheatsheets[title].summary}))]; const hits = haystack.filter((item) => `${item.title} ${item.body}`.toLowerCase().includes(query.toLowerCase())).slice(0, 25); document.getElementById('pageTitle').textContent = 'Search'; document.getElementById('view').innerHTML = `<div class="list">${hits.map((hit)=>`<article class="card"><span class="pill">${hit.type}</span><h2>${escapeHtml(hit.title)}</h2><p>${escapeHtml(hit.body)}</p></article>`).join('') || '<p>No results found.</p>'}</div>`; }

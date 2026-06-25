@@ -1,0 +1,39 @@
+[
+  {
+    "week": 1,
+    "focus": "Foundations and job requirements",
+    "tasks": [
+      "Analyze role expectations",
+      "Review JavaScript, HTML, CSS",
+      "Baseline mock interview"
+    ]
+  },
+  {
+    "week": 2,
+    "focus": "Frontend depth",
+    "tasks": [
+      "Browser rendering",
+      "Performance",
+      "Accessibility",
+      "Security"
+    ]
+  },
+  {
+    "week": 3,
+    "focus": "Architecture",
+    "tasks": [
+      "System design drills",
+      "API and data modeling",
+      "Trade-off practice"
+    ]
+  },
+  {
+    "week": 4,
+    "focus": "Interview polish",
+    "tasks": [
+      "Behavioral STAR stories",
+      "Mock interviews",
+      "Weak-area revision"
+    ]
+  }
+]

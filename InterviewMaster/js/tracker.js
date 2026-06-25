@@ -1,0 +1,2 @@
+/** Render preparation tracker. */
+export function renderTracker(state) { return `<div class="list">${state.topics.map((topic)=>`<article class="card"><h2>${topic.title}</h2><p><span class="pill">${topic.priority}</span> <span class="pill">${topic.estimatedHours}h estimated</span></p><div class="progress"><span style="width:${topic.progress}%"></span></div><p class="muted">Confidence ${topic.confidence}% · Revision count 0 · Last studied today · Notes linked</p></article>`).join('')}</div>`; }

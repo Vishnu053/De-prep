@@ -1,0 +1,152 @@
+[
+  {
+    "topic": "JavaScript",
+    "items": [
+      {
+        "type": "Official Documentation",
+        "title": "JavaScript official docs",
+        "url": "https://developer.mozilla.org/"
+      },
+      {
+        "type": "Practice",
+        "title": "JavaScript practice checklist",
+        "url": "https://web.dev/"
+      }
+    ]
+  },
+  {
+    "topic": "HTML",
+    "items": [
+      {
+        "type": "Official Documentation",
+        "title": "HTML official docs",
+        "url": "https://developer.mozilla.org/"
+      },
+      {
+        "type": "Practice",
+        "title": "HTML practice checklist",
+        "url": "https://web.dev/"
+      }
+    ]
+  },
+  {
+    "topic": "CSS",
+    "items": [
+      {
+        "type": "Official Documentation",
+        "title": "CSS official docs",
+        "url": "https://developer.mozilla.org/"
+      },
+      {
+        "type": "Practice",
+        "title": "CSS practice checklist",
+        "url": "https://web.dev/"
+      }
+    ]
+  },
+  {
+    "topic": "System Design",
+    "items": [
+      {
+        "type": "Official Documentation",
+        "title": "System Design official docs",
+        "url": "https://developer.mozilla.org/"
+      },
+      {
+        "type": "Practice",
+        "title": "System Design practice checklist",
+        "url": "https://web.dev/"
+      }
+    ]
+  },
+  {
+    "topic": "Databases",
+    "items": [
+      {
+        "type": "Official Documentation",
+        "title": "Databases official docs",
+        "url": "https://developer.mozilla.org/"
+      },
+      {
+        "type": "Practice",
+        "title": "Databases practice checklist",
+        "url": "https://web.dev/"
+      }
+    ]
+  },
+  {
+    "topic": "Security",
+    "items": [
+      {
+        "type": "Official Documentation",
+        "title": "Security official docs",
+        "url": "https://developer.mozilla.org/"
+      },
+      {
+        "type": "Practice",
+        "title": "Security practice checklist",
+        "url": "https://web.dev/"
+      }
+    ]
+  },
+  {
+    "topic": "Performance",
+    "items": [
+      {
+        "type": "Official Documentation",
+        "title": "Performance official docs",
+        "url": "https://developer.mozilla.org/"
+      },
+      {
+        "type": "Practice",
+        "title": "Performance practice checklist",
+        "url": "https://web.dev/"
+      }
+    ]
+  },
+  {
+    "topic": "Accessibility",
+    "items": [
+      {
+        "type": "Official Documentation",
+        "title": "Accessibility official docs",
+        "url": "https://developer.mozilla.org/"
+      },
+      {
+        "type": "Practice",
+        "title": "Accessibility practice checklist",
+        "url": "https://web.dev/"
+      }
+    ]
+  },
+  {
+    "topic": "Behavioral",
+    "items": [
+      {
+        "type": "Official Documentation",
+        "title": "Behavioral official docs",
+        "url": "https://developer.mozilla.org/"
+      },
+      {
+        "type": "Practice",
+        "title": "Behavioral practice checklist",
+        "url": "https://web.dev/"
+      }
+    ]
+  },
+  {
+    "topic": "Git",
+    "items": [
+      {
+        "type": "Official Documentation",
+        "title": "Git official docs",
+        "url": "https://developer.mozilla.org/"
+      },
+      {
+        "type": "Practice",
+        "title": "Git practice checklist",
+        "url": "https://web.dev/"
+      }
+    ]
+  }
+]

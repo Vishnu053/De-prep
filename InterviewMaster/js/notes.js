@@ -1,0 +1,7 @@
+import { put } from './db.js';
+/** Render notes editor. */
+export function renderNotes(state) { const note = state.notes[0] || { id: 'default-note', title: 'Pinned interview notes', body: '# Notes\n\nCapture patterns, examples, and STAR story drafts.', pinned: true }; setTimeout(() => bindNotes(note), 0); return `<article class="card"><input id="noteTitle" class="input" value="${note.title}" aria-label="Note title"><textarea id="noteBody" aria-label="Markdown note body">${note.body}</textarea><p class="muted">Markdown autosaves to IndexedDB. Use database export in Settings for backup.</p><button id="exportNote" class="button">Export Markdown</button></article>`; }
+/** Bind autosave interactions. */
+function bindNotes(note) { const title = document.getElementById('noteTitle'); const body = document.getElementById('noteBody'); const exportButton = document.getElementById('exportNote'); const save = () => put('notes', { ...note, title: title.value, body: body.value, updatedAt: new Date().toISOString() }); title.addEventListener('input', save); body.addEventListener('input', save); exportButton.addEventListener('click', () => download(`${title.value}.md`, body.value)); }
+/** Download text. */
+function download(name, text) { const link = document.createElement('a'); link.href = URL.createObjectURL(new Blob([text], { type: 'text/markdown' })); link.download = name; link.click(); URL.revokeObjectURL(link.href); }

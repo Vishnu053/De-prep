@@ -1,0 +1,576 @@
+{
+  "HTML": {
+    "summary": "Production-focused HTML notes tailored for a senior frontend/software interview.",
+    "sections": [
+      "Core concepts",
+      "APIs and patterns",
+      "Common pitfalls",
+      "Interview talking points"
+    ],
+    "tips": [
+      "Explain HTML with examples",
+      "Discuss trade-offs",
+      "Mention testing and observability"
+    ]
+  },
+  "CSS": {
+    "summary": "Production-focused CSS notes tailored for a senior frontend/software interview.",
+    "sections": [
+      "Core concepts",
+      "APIs and patterns",
+      "Common pitfalls",
+      "Interview talking points"
+    ],
+    "tips": [
+      "Explain CSS with examples",
+      "Discuss trade-offs",
+      "Mention testing and observability"
+    ]
+  },
+  "JavaScript": {
+    "summary": "Production-focused JavaScript notes tailored for a senior frontend/software interview.",
+    "sections": [
+      "Core concepts",
+      "APIs and patterns",
+      "Common pitfalls",
+      "Interview talking points"
+    ],
+    "tips": [
+      "Explain JavaScript with examples",
+      "Discuss trade-offs",
+      "Mention testing and observability"
+    ]
+  },
+  "TypeScript": {
+    "summary": "Production-focused TypeScript notes tailored for a senior frontend/software interview.",
+    "sections": [
+      "Core concepts",
+      "APIs and patterns",
+      "Common pitfalls",
+      "Interview talking points"
+    ],
+    "tips": [
+      "Explain TypeScript with examples",
+      "Discuss trade-offs",
+      "Mention testing and observability"
+    ]
+  },
+  "React": {
+    "summary": "Production-focused React notes tailored for a senior frontend/software interview.",
+    "sections": [
+      "Core concepts",
+      "APIs and patterns",
+      "Common pitfalls",
+      "Interview talking points"
+    ],
+    "tips": [
+      "Explain React with examples",
+      "Discuss trade-offs",
+      "Mention testing and observability"
+    ]
+  },
+  "Vue": {
+    "summary": "Production-focused Vue notes tailored for a senior frontend/software interview.",
+    "sections": [
+      "Core concepts",
+      "APIs and patterns",
+      "Common pitfalls",
+      "Interview talking points"
+    ],
+    "tips": [
+      "Explain Vue with examples",
+      "Discuss trade-offs",
+      "Mention testing and observability"
+    ]
+  },
+  "Node": {
+    "summary": "Production-focused Node notes tailored for a senior frontend/software interview.",
+    "sections": [
+      "Core concepts",
+      "APIs and patterns",
+      "Common pitfalls",
+      "Interview talking points"
+    ],
+    "tips": [
+      "Explain Node with examples",
+      "Discuss trade-offs",
+      "Mention testing and observability"
+    ]
+  },
+  "Express": {
+    "summary": "Production-focused Express notes tailored for a senior frontend/software interview.",
+    "sections": [
+      "Core concepts",
+      "APIs and patterns",
+      "Common pitfalls",
+      "Interview talking points"
+    ],
+    "tips": [
+      "Explain Express with examples",
+      "Discuss trade-offs",
+      "Mention testing and observability"
+    ]
+  },
+  "REST": {
+    "summary": "Production-focused REST notes tailored for a senior frontend/software interview.",
+    "sections": [
+      "Core concepts",
+      "APIs and patterns",
+      "Common pitfalls",
+      "Interview talking points"
+    ],
+    "tips": [
+      "Explain REST with examples",
+      "Discuss trade-offs",
+      "Mention testing and observability"
+    ]
+  },
+  "Authentication": {
+    "summary": "Production-focused Authentication notes tailored for a senior frontend/software interview.",
+    "sections": [
+      "Core concepts",
+      "APIs and patterns",
+      "Common pitfalls",
+      "Interview talking points"
+    ],
+    "tips": [
+      "Explain Authentication with examples",
+      "Discuss trade-offs",
+      "Mention testing and observability"
+    ]
+  },
+  "JWT": {
+    "summary": "Production-focused JWT notes tailored for a senior frontend/software interview.",
+    "sections": [
+      "Core concepts",
+      "APIs and patterns",
+      "Common pitfalls",
+      "Interview talking points"
+    ],
+    "tips": [
+      "Explain JWT with examples",
+      "Discuss trade-offs",
+      "Mention testing and observability"
+    ]
+  },
+  "OAuth": {
+    "summary": "Production-focused OAuth notes tailored for a senior frontend/software interview.",
+    "sections": [
+      "Core concepts",
+      "APIs and patterns",
+      "Common pitfalls",
+      "Interview talking points"
+    ],
+    "tips": [
+      "Explain OAuth with examples",
+      "Discuss trade-offs",
+      "Mention testing and observability"
+    ]
+  },
+  "Cookies": {
+    "summary": "Production-focused Cookies notes tailored for a senior frontend/software interview.",
+    "sections": [
+      "Core concepts",
+      "APIs and patterns",
+      "Common pitfalls",
+      "Interview talking points"
+    ],
+    "tips": [
+      "Explain Cookies with examples",
+      "Discuss trade-offs",
+      "Mention testing and observability"
+    ]
+  },
+  "Sessions": {
+    "summary": "Production-focused Sessions notes tailored for a senior frontend/software interview.",
+    "sections": [
+      "Core concepts",
+      "APIs and patterns",
+      "Common pitfalls",
+      "Interview talking points"
+    ],
+    "tips": [
+      "Explain Sessions with examples",
+      "Discuss trade-offs",
+      "Mention testing and observability"
+    ]
+  },
+  "SQL": {
+    "summary": "Production-focused SQL notes tailored for a senior frontend/software interview.",
+    "sections": [
+      "Core concepts",
+      "APIs and patterns",
+      "Common pitfalls",
+      "Interview talking points"
+    ],
+    "tips": [
+      "Explain SQL with examples",
+      "Discuss trade-offs",
+      "Mention testing and observability"
+    ]
+  },
+  "MongoDB": {
+    "summary": "Production-focused MongoDB notes tailored for a senior frontend/software interview.",
+    "sections": [
+      "Core concepts",
+      "APIs and patterns",
+      "Common pitfalls",
+      "Interview talking points"
+    ],
+    "tips": [
+      "Explain MongoDB with examples",
+      "Discuss trade-offs",
+      "Mention testing and observability"
+    ]
+  },
+  "Git": {
+    "summary": "Production-focused Git notes tailored for a senior frontend/software interview.",
+    "sections": [
+      "Core concepts",
+      "APIs and patterns",
+      "Common pitfalls",
+      "Interview talking points"
+    ],
+    "tips": [
+      "Explain Git with examples",
+      "Discuss trade-offs",
+      "Mention testing and observability"
+    ]
+  },
+  "GitHub": {
+    "summary": "Production-focused GitHub notes tailored for a senior frontend/software interview.",
+    "sections": [
+      "Core concepts",
+      "APIs and patterns",
+      "Common pitfalls",
+      "Interview talking points"
+    ],
+    "tips": [
+      "Explain GitHub with examples",
+      "Discuss trade-offs",
+      "Mention testing and observability"
+    ]
+  },
+  "Docker": {
+    "summary": "Production-focused Docker notes tailored for a senior frontend/software interview.",
+    "sections": [
+      "Core concepts",
+      "APIs and patterns",
+      "Common pitfalls",
+      "Interview talking points"
+    ],
+    "tips": [
+      "Explain Docker with examples",
+      "Discuss trade-offs",
+      "Mention testing and observability"
+    ]
+  },
+  "AWS": {
+    "summary": "Production-focused AWS notes tailored for a senior frontend/software interview.",
+    "sections": [
+      "Core concepts",
+      "APIs and patterns",
+      "Common pitfalls",
+      "Interview talking points"
+    ],
+    "tips": [
+      "Explain AWS with examples",
+      "Discuss trade-offs",
+      "Mention testing and observability"
+    ]
+  },
+  "CI/CD": {
+    "summary": "Production-focused CI/CD notes tailored for a senior frontend/software interview.",
+    "sections": [
+      "Core concepts",
+      "APIs and patterns",
+      "Common pitfalls",
+      "Interview talking points"
+    ],
+    "tips": [
+      "Explain CI/CD with examples",
+      "Discuss trade-offs",
+      "Mention testing and observability"
+    ]
+  },
+  "Performance": {
+    "summary": "Production-focused Performance notes tailored for a senior frontend/software interview.",
+    "sections": [
+      "Core concepts",
+      "APIs and patterns",
+      "Common pitfalls",
+      "Interview talking points"
+    ],
+    "tips": [
+      "Explain Performance with examples",
+      "Discuss trade-offs",
+      "Mention testing and observability"
+    ]
+  },
+  "Accessibility": {
+    "summary": "Production-focused Accessibility notes tailored for a senior frontend/software interview.",
+    "sections": [
+      "Core concepts",
+      "APIs and patterns",
+      "Common pitfalls",
+      "Interview talking points"
+    ],
+    "tips": [
+      "Explain Accessibility with examples",
+      "Discuss trade-offs",
+      "Mention testing and observability"
+    ]
+  },
+  "Security": {
+    "summary": "Production-focused Security notes tailored for a senior frontend/software interview.",
+    "sections": [
+      "Core concepts",
+      "APIs and patterns",
+      "Common pitfalls",
+      "Interview talking points"
+    ],
+    "tips": [
+      "Explain Security with examples",
+      "Discuss trade-offs",
+      "Mention testing and observability"
+    ]
+  },
+  "System Design": {
+    "summary": "Production-focused System Design notes tailored for a senior frontend/software interview.",
+    "sections": [
+      "Core concepts",
+      "APIs and patterns",
+      "Common pitfalls",
+      "Interview talking points"
+    ],
+    "tips": [
+      "Explain System Design with examples",
+      "Discuss trade-offs",
+      "Mention testing and observability"
+    ]
+  },
+  "Design Patterns": {
+    "summary": "Production-focused Design Patterns notes tailored for a senior frontend/software interview.",
+    "sections": [
+      "Core concepts",
+      "APIs and patterns",
+      "Common pitfalls",
+      "Interview talking points"
+    ],
+    "tips": [
+      "Explain Design Patterns with examples",
+      "Discuss trade-offs",
+      "Mention testing and observability"
+    ]
+  },
+  "Microservices": {
+    "summary": "Production-focused Microservices notes tailored for a senior frontend/software interview.",
+    "sections": [
+      "Core concepts",
+      "APIs and patterns",
+      "Common pitfalls",
+      "Interview talking points"
+    ],
+    "tips": [
+      "Explain Microservices with examples",
+      "Discuss trade-offs",
+      "Mention testing and observability"
+    ]
+  },
+  "Caching": {
+    "summary": "Production-focused Caching notes tailored for a senior frontend/software interview.",
+    "sections": [
+      "Core concepts",
+      "APIs and patterns",
+      "Common pitfalls",
+      "Interview talking points"
+    ],
+    "tips": [
+      "Explain Caching with examples",
+      "Discuss trade-offs",
+      "Mention testing and observability"
+    ]
+  },
+  "Load Balancing": {
+    "summary": "Production-focused Load Balancing notes tailored for a senior frontend/software interview.",
+    "sections": [
+      "Core concepts",
+      "APIs and patterns",
+      "Common pitfalls",
+      "Interview talking points"
+    ],
+    "tips": [
+      "Explain Load Balancing with examples",
+      "Discuss trade-offs",
+      "Mention testing and observability"
+    ]
+  },
+  "HTTP": {
+    "summary": "Production-focused HTTP notes tailored for a senior frontend/software interview.",
+    "sections": [
+      "Core concepts",
+      "APIs and patterns",
+      "Common pitfalls",
+      "Interview talking points"
+    ],
+    "tips": [
+      "Explain HTTP with examples",
+      "Discuss trade-offs",
+      "Mention testing and observability"
+    ]
+  },
+  "HTTPS": {
+    "summary": "Production-focused HTTPS notes tailored for a senior frontend/software interview.",
+    "sections": [
+      "Core concepts",
+      "APIs and patterns",
+      "Common pitfalls",
+      "Interview talking points"
+    ],
+    "tips": [
+      "Explain HTTPS with examples",
+      "Discuss trade-offs",
+      "Mention testing and observability"
+    ]
+  },
+  "Browser Rendering": {
+    "summary": "Production-focused Browser Rendering notes tailored for a senior frontend/software interview.",
+    "sections": [
+      "Core concepts",
+      "APIs and patterns",
+      "Common pitfalls",
+      "Interview talking points"
+    ],
+    "tips": [
+      "Explain Browser Rendering with examples",
+      "Discuss trade-offs",
+      "Mention testing and observability"
+    ]
+  },
+  "Memory Management": {
+    "summary": "Production-focused Memory Management notes tailored for a senior frontend/software interview.",
+    "sections": [
+      "Core concepts",
+      "APIs and patterns",
+      "Common pitfalls",
+      "Interview talking points"
+    ],
+    "tips": [
+      "Explain Memory Management with examples",
+      "Discuss trade-offs",
+      "Mention testing and observability"
+    ]
+  },
+  "Event Loop": {
+    "summary": "Production-focused Event Loop notes tailored for a senior frontend/software interview.",
+    "sections": [
+      "Core concepts",
+      "APIs and patterns",
+      "Common pitfalls",
+      "Interview talking points"
+    ],
+    "tips": [
+      "Explain Event Loop with examples",
+      "Discuss trade-offs",
+      "Mention testing and observability"
+    ]
+  },
+  "Closures": {
+    "summary": "Production-focused Closures notes tailored for a senior frontend/software interview.",
+    "sections": [
+      "Core concepts",
+      "APIs and patterns",
+      "Common pitfalls",
+      "Interview talking points"
+    ],
+    "tips": [
+      "Explain Closures with examples",
+      "Discuss trade-offs",
+      "Mention testing and observability"
+    ]
+  },
+  "Prototype": {
+    "summary": "Production-focused Prototype notes tailored for a senior frontend/software interview.",
+    "sections": [
+      "Core concepts",
+      "APIs and patterns",
+      "Common pitfalls",
+      "Interview talking points"
+    ],
+    "tips": [
+      "Explain Prototype with examples",
+      "Discuss trade-offs",
+      "Mention testing and observability"
+    ]
+  },
+  "Async": {
+    "summary": "Production-focused Async notes tailored for a senior frontend/software interview.",
+    "sections": [
+      "Core concepts",
+      "APIs and patterns",
+      "Common pitfalls",
+      "Interview talking points"
+    ],
+    "tips": [
+      "Explain Async with examples",
+      "Discuss trade-offs",
+      "Mention testing and observability"
+    ]
+  },
+  "Promises": {
+    "summary": "Production-focused Promises notes tailored for a senior frontend/software interview.",
+    "sections": [
+      "Core concepts",
+      "APIs and patterns",
+      "Common pitfalls",
+      "Interview talking points"
+    ],
+    "tips": [
+      "Explain Promises with examples",
+      "Discuss trade-offs",
+      "Mention testing and observability"
+    ]
+  },
+  "Fetch": {
+    "summary": "Production-focused Fetch notes tailored for a senior frontend/software interview.",
+    "sections": [
+      "Core concepts",
+      "APIs and patterns",
+      "Common pitfalls",
+      "Interview talking points"
+    ],
+    "tips": [
+      "Explain Fetch with examples",
+      "Discuss trade-offs",
+      "Mention testing and observability"
+    ]
+  },
+  "WebSockets": {
+    "summary": "Production-focused WebSockets notes tailored for a senior frontend/software interview.",
+    "sections": [
+      "Core concepts",
+      "APIs and patterns",
+      "Common pitfalls",
+      "Interview talking points"
+    ],
+    "tips": [
+      "Explain WebSockets with examples",
+      "Discuss trade-offs",
+      "Mention testing and observability"
+    ]
+  },
+  "Testing": {
+    "summary": "Production-focused Testing notes tailored for a senior frontend/software interview.",
+    "sections": [
+      "Core concepts",
+      "APIs and patterns",
+      "Common pitfalls",
+      "Interview talking points"
+    ],
+    "tips": [
+      "Explain Testing with examples",
+      "Discuss trade-offs",
+      "Mention testing and observability"
+    ]
+  }
+}

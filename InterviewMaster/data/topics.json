@@ -1,0 +1,112 @@
+[
+  {
+    "id": "javascript",
+    "title": "JavaScript",
+    "priority": "High",
+    "estimatedHours": 6,
+    "skills": [
+      "JavaScript"
+    ],
+    "confidence": 40,
+    "progress": 0
+  },
+  {
+    "id": "html",
+    "title": "HTML",
+    "priority": "Medium",
+    "estimatedHours": 6,
+    "skills": [
+      "HTML"
+    ],
+    "confidence": 40,
+    "progress": 0
+  },
+  {
+    "id": "css",
+    "title": "CSS",
+    "priority": "Medium",
+    "estimatedHours": 6,
+    "skills": [
+      "CSS"
+    ],
+    "confidence": 40,
+    "progress": 0
+  },
+  {
+    "id": "system-design",
+    "title": "System Design",
+    "priority": "High",
+    "estimatedHours": 6,
+    "skills": [
+      "System Design"
+    ],
+    "confidence": 40,
+    "progress": 0
+  },
+  {
+    "id": "databases",
+    "title": "Databases",
+    "priority": "Medium",
+    "estimatedHours": 6,
+    "skills": [
+      "Databases"
+    ],
+    "confidence": 40,
+    "progress": 0
+  },
+  {
+    "id": "security",
+    "title": "Security",
+    "priority": "High",
+    "estimatedHours": 6,
+    "skills": [
+      "Security"
+    ],
+    "confidence": 40,
+    "progress": 0
+  },
+  {
+    "id": "performance",
+    "title": "Performance",
+    "priority": "Medium",
+    "estimatedHours": 6,
+    "skills": [
+      "Performance"
+    ],
+    "confidence": 40,
+    "progress": 0
+  },
+  {
+    "id": "accessibility",
+    "title": "Accessibility",
+    "priority": "Medium",
+    "estimatedHours": 6,
+    "skills": [
+      "Accessibility"
+    ],
+    "confidence": 40,
+    "progress": 0
+  },
+  {
+    "id": "behavioral",
+    "title": "Behavioral",
+    "priority": "Medium",
+    "estimatedHours": 6,
+    "skills": [
+      "Behavioral"
+    ],
+    "confidence": 40,
+    "progress": 0
+  },
+  {
+    "id": "git",
+    "title": "Git",
+    "priority": "Medium",
+    "estimatedHours": 6,
+    "skills": [
+      "Git"
+    ],
+    "confidence": 40,
+    "progress": 0
+  }
+]
